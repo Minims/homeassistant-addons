@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.11.7 (dev)
+
+- Fixed: Wrap `schedule.run_pending()` so a single job failure no longer kills the polling thread ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
+- Fixed: Isolate per-device processing in `update_devices_status` so one device error does not block the rest ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
+- Fixed: Publish telemetry fields (battery, temperature, rlink_quality) from WebSocket `device.status` events ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
+- Fixed: Keep the camera's advertised H264 profile-level-id in SDP offers instead of forcing Baseline ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
+- Fixed: Handle `stream_stop` for WebRTC backends by closing the session and cancelling reconnect ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
+
 ## 2026.11.6
 
 - Updated: Pin SomfyProtect2MQTT to the 2026.11.6 release
