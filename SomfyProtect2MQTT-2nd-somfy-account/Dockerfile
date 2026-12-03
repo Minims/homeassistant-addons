@@ -40,7 +40,7 @@ RUN apk update && apk add --no-cache \
 RUN python3 -c "from pathlib import Path; import site; [meta.write_text(meta.read_text().replace('Version: python-', 'Version: ')) for base in map(Path, site.getsitepackages()) if base.exists() for meta in base.rglob('*.dist-info/METADATA') if 'Version: python-' in meta.read_text()]"
 
 # SomfyProtect2MQTT version
-ARG VERSION=2026.11.6
+ARG VERSION=2026.11.8
 
 # Download source and untar
 WORKDIR /usr/bin

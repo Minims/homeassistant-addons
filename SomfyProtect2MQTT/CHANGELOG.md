@@ -1,21 +1,18 @@
 # Changelog
 
-## 2026.11.8 (dev)
+## 2026.11.8
 
 - Fixed: Match H264 fmtp lines by payload type from `a=rtpmap` instead of a substring test ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
 - Fixed: Cache video and audio stream parameters so HLS segments no longer wait on the frame queues ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
 - Fixed: Return `503` with `Retry-After` for an empty HLS playlist instead of an empty `200` response ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
 - Fixed: Send an initial keyframe request (PLI) when the WebRTC connection is established ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
-- Updated: `aiortc` to 1.17.0, `pyyaml` to 6.0.4, `python-ffmpeg-video-streaming` to 0.1.17 and `pylint` to 4.1.5
-- Updated: GitHub Actions to `actions/checkout` v7, `astral-sh/setup-uv` v10 and Docker actions v4/v7
-
-## 2026.11.7 (dev)
-
+- Fixed: Keep the camera's advertised H264 profile-level-id in SDP offers instead of forcing Baseline ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
+- Fixed: Handle `stream_stop` for WebRTC backends by closing the session and cancelling reconnect ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
 - Fixed: Wrap `schedule.run_pending()` so a single job failure no longer kills the polling thread ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
 - Fixed: Isolate per-device processing in `update_devices_status` so one device error does not block the rest ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
 - Fixed: Publish telemetry fields (battery, temperature, rlink_quality) from WebSocket `device.status` events ([#277](https://github.com/Minims/SomfyProtect2MQTT/issues/277))
-- Fixed: Keep the camera's advertised H264 profile-level-id in SDP offers instead of forcing Baseline ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
-- Fixed: Handle `stream_stop` for WebRTC backends by closing the session and cancelling reconnect ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
+- Updated: `aiortc` to 1.17.0, `pyyaml` to 6.0.4, `python-ffmpeg-video-streaming` to 0.1.17 and `pylint` to 4.1.5
+- Updated: GitHub Actions to `actions/checkout` v7, `astral-sh/setup-uv` v10 and Docker actions v4/v7
 
 ## 2026.11.6
 
