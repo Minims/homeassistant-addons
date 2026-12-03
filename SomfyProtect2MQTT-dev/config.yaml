@@ -1,7 +1,7 @@
 ---
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: SomfyProtect2MQTT-dev
-version: 2026.11.8
+version: 2026.12.0
 slug: somfy-protect-2-mqtt-dev
 description: "Publish Somfy Home Alarm as MQTT messages (dev branch)"
 url: https://github.com/Minims/homeassistant-addons/tree/main/SomfyProtect2MQTT-dev
@@ -53,6 +53,7 @@ options:
   streaming: mqtt
   hls_host: 0.0.0.0
   hls_port: 8090
+  webrtc_ip: ""
   debug: false
 schema:
   somfy_protect:
@@ -82,4 +83,5 @@ schema:
   streaming: str?
   hls_host: str?
   hls_port: int?
+  webrtc_ip: str?
   debug: bool

@@ -48,6 +48,7 @@ manual_snapshot: false
 streaming: mqtt
 hls_host: 0.0.0.0
 hls_port: 8090
+webrtc_ip: ""
 debug: false
 ```
 
@@ -134,6 +135,10 @@ Address used by the HLS server. Keep `0.0.0.0` for the Home Assistant add-on.
 ### Option `hls_port`
 
 Port used by the HLS server. The default is `8090`.
+
+### Option `webrtc_ip`
+
+Optional: force a specific local IP address for WebRTC ICE host candidates. Leave blank to automatically filter and use host network IP candidates.
 
 ### Option `debug`
 
