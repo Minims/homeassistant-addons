@@ -40,7 +40,7 @@ RUN apk update && apk add --no-cache \
 RUN python3 -c "from pathlib import Path; import site; [meta.write_text(meta.read_text().replace('Version: python-', 'Version: ')) for base in map(Path, site.getsitepackages()) if base.exists() for meta in base.rglob('*.dist-info/METADATA') if 'Version: python-' in meta.read_text()]"
 
 # Pin the tested dev revision so rebuilding the addon uses the same code.
-ARG SOMFY_REF=4e29aa4a5a13d05c926836718819fd2ea9bf839c
+ARG SOMFY_REF=c68c19d9ed8e0ae10ed200e89957a560296c6f0e
 # hadolint ignore=DL3020
 ADD "https://github.com/Minims/SomfyProtect2MQTT/archive/${SOMFY_REF}.tar.gz" /tmp/somfy.tar.gz
 RUN mkdir -p /usr/bin/SomfyProtect2MQTT \
