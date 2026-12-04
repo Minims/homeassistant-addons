@@ -48,6 +48,7 @@ manual_snapshot: false
 streaming: mqtt
 hls_host: 0.0.0.0
 hls_port: 8090
+webrtc_ip: ""
 debug: false
 ```
 
@@ -135,6 +136,10 @@ Address used by the HLS server. Keep `0.0.0.0` for the Home Assistant add-on.
 
 Port used by the HLS server. The default is `8090`.
 
+### Option `webrtc_ip`
+
+Optional: force a specific local IP address for WebRTC ICE host candidates. Leave blank to automatically filter and use host network IP candidates.
+
 ### Option `debug`
 
 Enable/Disable debug mode.
@@ -142,7 +147,7 @@ Enable/Disable debug mode.
 ## Runtime and development checks
 
 The addon uses Python 3.14 from its Alpine base. Its Dockerfile downloads the
-stable SomfyProtect2MQTT `2026.11.6` release. The image build checks native
+stable SomfyProtect2MQTT `2026.12.2` release. The image build checks native
 CRC32C and OpenCV's FFmpeg backend.
 
 Generated configuration and the Somfy token cache are stored in `/data/config.yaml`

@@ -79,6 +79,9 @@ configuration:
   hls_port:
     name: HLS Port
     description: Port used by the HLS server.
+  webrtc_ip:
+    name: WebRTC IP
+    description: Optional local IP address to force for WebRTC ICE host candidates. Leave empty to auto-detect.
   debug:
     name: Debug
     description: Enable debug logging for troubleshooting.

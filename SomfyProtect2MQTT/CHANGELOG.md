@@ -1,8 +1,7 @@
 # Changelog
 
-## 2026.12.2a
+## 2026.12.2
 
-- Updated: `aiortc` to 1.17.2
 - Fixed: Redact OAuth refresh tokens and token dict dumps from logs
 - Fixed: Align ICE host candidate filter with aioice rules for WebRTC compatibility
 - Fixed: Drop insecure SSL `verify=False` retry on all hosts (video.myfox.io now uses pinned root CA)
