@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.1
+
+- Fixed: Automatically fallback and retry with `verify=False` on video endpoints (`video.myfox.io`) when facing self-signed SSL certificate issues ([#297](https://github.com/Minims/SomfyProtect2MQTT/issues/297))
+- Fixed: Isolate device event fetching failures in `update_devices_status` so a single failing video doorbell event request never blocks state updates for other devices ([#297](https://github.com/Minims/SomfyProtect2MQTT/issues/297))
+
 ## 2026.12.0
 
 - Added: Support for `webrtc_ip` configuration option to force a specific local IP for WebRTC ICE host candidates ([#274](https://github.com/Minims/SomfyProtect2MQTT/issues/274))
