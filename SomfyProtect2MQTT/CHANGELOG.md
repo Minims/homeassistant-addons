@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.2a
+
+- Updated: `aiortc` to 1.17.2
+- Fixed: Redact OAuth refresh tokens and token dict dumps from logs
+- Fixed: Align ICE host candidate filter with aioice rules for WebRTC compatibility
+- Fixed: Drop insecure SSL `verify=False` retry on all hosts (video.myfox.io now uses pinned root CA)
+- Fixed: Skip HA OS hassio bridge interface in WebRTC ICE candidates
+- Fixed: Stop WebRTC loop for videophones on `stream_stop` MQTT message
+- Fixed: Working PLI, stable-session retry budget, cleanup on video timeout
+
 ## 2026.12.1
 
 - Fixed: Automatically fallback and retry with `verify=False` on video endpoints (`video.myfox.io`) when facing self-signed SSL certificate issues ([#297](https://github.com/Minims/SomfyProtect2MQTT/issues/297))
