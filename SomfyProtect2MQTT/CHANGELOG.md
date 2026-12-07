@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.3a (dev)
+
+- Fix session ownership so STOP and late offers cannot restart or replace the current stream.
+- Retry failed sessions with a bounded budget that resets after a session delivers video and lasts 45 seconds.
+- Expire stalled HLS playlists after 15 seconds, retain advertised segments during reconnection, and mark timeline discontinuities.
+- Reject empty or audio-only HLS segments and correct audio timing after an input pause.
+- Restore requested streams after WebSocket READY using the current token.
+- Add bounded WebSocket recovery after repeated ICE failures with successful STUN discovery and no incoming checks or responses, while protecting other active streams.
+- Correct DTLS role negotiation and target keyframe requests at the primary video SSRC when RTX is used.
+- Add debug diagnostics for negotiated video formats, RTP statistics and decoded frame dimensions.
+- Full HD on affected Outdoor Cameras still requires hardware validation. HD remains the confirmed workaround.
+
 ## 2026.12.2
 
 - Fixed: Redact OAuth refresh tokens and token dict dumps from logs
