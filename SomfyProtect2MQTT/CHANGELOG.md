@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.3b (dev)
+
+- Recover the WebSocket after a confirmed ICE failure followed by a session announcement timeout, or after confirmed ICE failures across cameras on the same connection (#305).
+- Keep video negotiation, RTP totals and decoder errors visible in debug logs by omitting individual RTP packet traces (#302).
+- HD remains the workaround for affected Outdoor Cameras when FHD stalls.
+
 ## 2026.12.3a (dev)
 
 - Fix session ownership so STOP and late offers cannot restart or replace the current stream.
