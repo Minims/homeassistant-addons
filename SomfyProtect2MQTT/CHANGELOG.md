@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.3c (dev)
+
+- Log RTP routing by payload type, SRTP and parsing errors, and RTCP sender counts in debug mode on failure or manual stop (#302).
+- HD remains the workaround for Outdoor Cameras affected by the FHD issue.
+
 ## 2026.12.3b (dev)
 
 - Recover the WebSocket after a confirmed ICE failure followed by a session announcement timeout, or after confirmed ICE failures across cameras on the same connection (#305).
