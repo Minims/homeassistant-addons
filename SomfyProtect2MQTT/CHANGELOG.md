@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.3d (dev)
+
+- Refresh the selected camera one second after changing its video backend. Publish the backend reported by Somfy and check again two seconds later if it still differs (#311).
+- Ignore backend state messages echoed by MQTT after reconnection.
+
 ## 2026.12.3c (dev)
 
 - Log RTP routing by payload type, SRTP and parsing errors, and RTCP sender counts in debug mode on failure or manual stop (#302).
