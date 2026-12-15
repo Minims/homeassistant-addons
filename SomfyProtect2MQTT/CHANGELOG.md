@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.3
+
+- Keep ICE candidates received between a session announcement and its offer, and log ignored offers in debug mode (#297, #311).
+- Include the WebRTC recovery, diagnostics, streaming and video backend improvements from the 2026.12.3 development releases.
+
 ## 2026.12.3d (dev)
 
 - Refresh the selected camera one second after changing its video backend. Publish the backend reported by Somfy and check again two seconds later if it still differs (#311).
