@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.5a (dev)
+
+- Keep up to eight HLS segments available across WebRTC reconnects for up to 15 seconds after the last publication. STOP still withdraws the playlist immediately (#317).
+- Ignore repeated `stream_start` commands while WebRTC video is fresh.
+- Log the selected ICE route, STUN counters, video frame age and keep-alive replies in debug mode, plus session duration on remote hang-up.
+
 ## 2026.12.4
 
 - Correct audio drift that could cause the HLS muxer to reject consecutive segments and freeze live video (#317).
