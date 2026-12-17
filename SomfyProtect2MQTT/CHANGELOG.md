@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.4
+
+- Correct audio drift that could cause the HLS muxer to reject consecutive segments and freeze live video (#317).
+
 ## 2026.12.3
 
 - Keep ICE candidates received between a session announcement and its offer, and log ignored offers in debug mode (#297, #311).
