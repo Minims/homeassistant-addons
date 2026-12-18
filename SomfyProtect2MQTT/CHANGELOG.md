@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.5b (dev)
+
+- Reset the retry budget after 15 seconds of published WebRTC video so repeated 30-second disconnects can recover (#317).
+- Keep the latest decoded video frames when the encoder queue is full.
+- Publish the stream switch state explicitly and reset it to OFF after an add-on restart.
+- Distinguish missing, late, invalid and error STUN responses in debug logs without exposing ICE credentials.
+
 ## 2026.12.5a (dev)
 
 - Keep up to eight HLS segments available across WebRTC reconnects for up to 15 seconds after the last publication. STOP still withdraws the playlist immediately (#317).
