@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.5c (dev)
+
+- Allow authenticated Somfy ICE consent replies up to two seconds while preserving the 30-second consent expiry and immediate revocation on authenticated 403 replies (#317).
+- Send a hang-up for accepted WebRTC sessions before retrying when no offer arrives (#297).
+
 ## 2026.12.5b (dev)
 
 - Reset the retry budget after 15 seconds of published WebRTC video so repeated 30-second disconnects can recover (#317).
