@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.6a1 (dev)
+
+- Keep earlier ICE consent transactions pending while sending new checks, so authenticated replies delayed beyond two seconds can renew consent. Preserve the 30-second consent expiry, single transmissions and cleanup at STOP (#297).
+- Avoid the unsupported REST stop call for identified videophones with an unset backend. Preserve existing behavior for unknown devices and Evostream.
+- Log a clear warning when a videophone rejects manual snapshot refresh with HTTP 400. Do not publish an old image or remove snapshot controls based solely on that response.
+
 ## 2026.12.5
 
 - Preserve the HLS playlist and recent segments across automatic WebRTC reconnects. STOP still withdraws the playlist immediately.
