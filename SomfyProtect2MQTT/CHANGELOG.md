@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.5
+
+- Preserve the HLS playlist and recent segments across automatic WebRTC reconnects. STOP still withdraws the playlist immediately.
+- Accept authenticated Somfy consent responses delayed up to two seconds while preserving 30-second consent expiry and immediate authenticated revocation.
+- Reset retry attempts after sustained video, ignore redundant starts while streaming and release announced sessions before retrying an offer timeout.
+- Keep recent decoded frames under encoder overload and publish the stream switch state explicitly.
+- Reject stream starts when the device API explicitly reports a closed privacy shutter, without opening it automatically (#297).
+- Add pseudonymized session diagnostics for ignored hang-ups. The roughly 30-second and 61-second disconnects remain under investigation (#297, #322).
+
 ## 2026.12.5c (dev)
 
 - Allow authenticated Somfy ICE consent replies up to two seconds while preserving the 30-second consent expiry and immediate revocation on authenticated 403 replies (#317).
