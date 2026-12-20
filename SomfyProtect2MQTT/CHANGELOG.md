@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026.12.6a1 (dev)
+## 2026.12.6a (dev)
 
 - Keep earlier ICE consent transactions pending while sending new checks, so authenticated replies delayed beyond two seconds can renew consent. Preserve the 30-second consent expiry, single transmissions and cleanup at STOP (#297).
 - Avoid the unsupported REST stop call for identified videophones with an unset backend. Preserve existing behavior for unknown devices and Evostream.
