@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.6c (dev)
+
+- Preserve the existing peer and HLS stream when an identical offer repeats for the same active WebRTC session (#297).
+- Add pseudonymized debug decisions to distinguish repeated offers from changed SDP during negotiation, without exposing SDP contents.
+- Preserve negotiation failure cleanup for malformed offers and complete peer/HLS cleanup if a session replacement is cancelled.
+- Keep existing consent validation and recovery behavior. Remote hang-ups around 61 seconds remain under investigation (#322).
+
 ## 2026.12.6b (dev)
 
 - Add selected ICE pair and overall transport receive counters to debug logs, with a pseudonymized pair reference (#297). Compare successive samples to investigate the media path when consent replies stop.
