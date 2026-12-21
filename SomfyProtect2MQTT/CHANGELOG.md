@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.6b (dev)
+
+- Add selected ICE pair and overall transport receive counters to debug logs, with a pseudonymized pair reference (#297). Compare successive samples to investigate the media path when consent replies stop.
+- Preserve consent validation, the 30-second expiry and automatic reconnect behavior. The cause of missing consent replies remains under investigation.
+
 ## 2026.12.6a (dev)
 
 - Keep earlier ICE consent transactions pending while sending new checks, so authenticated replies delayed beyond two seconds can renew consent. Preserve the 30-second consent expiry, single transmissions and cleanup at STOP (#297).
