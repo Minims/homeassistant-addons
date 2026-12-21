@@ -537,5 +537,12 @@
     "SomfyProtect2MQTT": 716,
     "SomfyProtect2MQTT-2nd-somfy-account": 16,
     "SomfyProtect2MQTT-dev": 27
+  },
+  "2026-12-21": {
+    "MyFox2MQTT": 31,
+    "MyFox2MQTT-dev": 5,
+    "SomfyProtect2MQTT": 717,
+    "SomfyProtect2MQTT-2nd-somfy-account": 16,
+    "SomfyProtect2MQTT-dev": 26
   }
 }
