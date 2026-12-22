@@ -21,13 +21,13 @@ Installation counts come from [Home Assistant Analytics](https://analytics.home-
 
 <!-- installations:start -->
 
-Last refreshed: 2026-12-21 (UTC).
+Last refreshed: 2026-12-22 (UTC).
 
 <!-- installations:end -->
 
 <!-- installations-graph -->
 
-![Installation evolution over the last year](.github/data/installations.svg?v=2026-12-21)
+![Installation evolution over the last year](.github/data/installations.svg?v=2026-12-22)
 
 ### <img src="SomfyProtect2MQTT/icon.png" width="40px"> [SomfyProtect2MQTT add-on](./SomfyProtect2MQTT)
 
