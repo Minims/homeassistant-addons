@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.6
+
+- Preserve authenticated delayed ICE consent replies while retaining validation and the 30-second expiry (#297).
+- Avoid unsupported videophone STOP requests and report rejected snapshot refreshes without publishing stale images.
+- Preserve existing streams on identical repeated offers and complete cleanup when negotiation is cancelled.
+- Add ICE receive counters and repeated-offer diagnostics. Remote hang-ups around 61 seconds remain under investigation (#322).
+
 ## 2026.12.6c (dev)
 
 - Preserve the existing peer and HLS stream when an identical offer repeats for the same active WebRTC session (#297).
