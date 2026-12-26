@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.9
+
+- Send WebRTC keep-alives every 30 seconds during live video to address periodic interruptions ([#322](https://github.com/Minims/SomfyProtect2MQTT/issues/322)).
+- Log the reported cause of remote hang-ups when available.
+
 ## 2026.12.8
 
 - Reconnect the WebSocket after Somfy refreshes the access token to prevent live view failures across cameras ([#328](https://github.com/Minims/SomfyProtect2MQTT/issues/328)).
