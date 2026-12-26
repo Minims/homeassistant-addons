@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.8
+
+- Reconnect the WebSocket after Somfy refreshes the access token to prevent live view failures across cameras ([#328](https://github.com/Minims/SomfyProtect2MQTT/issues/328)).
+- Wait for active streams, negotiations and retries to finish before reconnecting.
+
 ## 2026.12.7
 
 - Fix the stale build argument that installed SomfyProtect2MQTT 2026.12.2 instead of 2026.12.6 ([#329](https://github.com/Minims/SomfyProtect2MQTT/issues/329)).
