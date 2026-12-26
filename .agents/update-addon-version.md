@@ -47,15 +47,23 @@ Mettre a jour :
 
 ### 2. build.yaml
 
-Mettre a jour :
+Pour Somfy, ne pas definir `args.VERSION` ni `args.SOMFY_REF` dans `build.yaml`.
+Supervisor transmet ces arguments au build et ecrase la version source du Dockerfile (SomfyProtect2MQTT #329).
+Le Dockerfile est la seule reference de version source.
 
-- `args.VERSION: "<new_version>"`
+Pour les autres addons, mettre a jour `args.VERSION` si ce champ existe deja.
 
 ### 3. Dockerfile
 
 Mettre a jour si present :
 
-- `ARG VERSION=<new_version>`
+- `ARG VERSION=<source_version>`
+- `ARG SOMFY_REF=refs/tags/<source_version>` pour Somfy dev si la source est un tag
+
+Une release de packaging peut augmenter la version de `config.yaml` sans changer
+le tag source du Dockerfile. Exemple : addon Somfy `2026.12.7`, source `2026.12.6`.
+Ne pas utiliser `BUILD_VERSION` comme tag source : il contient la version de l'addon.
+Pour une release applicative, aligner la version source sur le tag publie.
 
 Attention :
 
@@ -78,6 +86,7 @@ Regles :
 - rester concis
 - reprendre les changements utiles depuis le projet source ou le compare GitHub
 - ne pas dupliquer une entree deja presente
+- les changelogs Somfy dev et second compte sont des liens vers le changelog stable : modifier la cible une seule fois
 
 ## Methode recommandee
 
@@ -91,7 +100,8 @@ Regles :
    - `CHANGELOG.md`
 5. Relire les fichiers modifies
 6. Verifier avec une recherche globale qu'il ne reste pas d'ancienne version oubliee
-7. Committer en un seul commit si la release est logique et atomique
+7. Pour Somfy, executer `bash tests/test_somfyprotect_build.sh` (necessite yq)
+8. Committer uniquement sur demande explicite, en un seul commit si la release est atomique
 
 ## Checklist anti-oubli
 
@@ -105,6 +115,7 @@ Verifier selon le scope demande :
 - `SomfyProtect2MQTT/CHANGELOG.md`
 - `SomfyProtect2MQTT-dev/config.yaml`
 - `SomfyProtect2MQTT-dev/build.yaml`
+- `SomfyProtect2MQTT-dev/Dockerfile`
 - `SomfyProtect2MQTT-dev/CHANGELOG.md`
 - `SomfyProtect2MQTT-2nd-somfy-account/config.yaml`
 - `SomfyProtect2MQTT-2nd-somfy-account/build.yaml`

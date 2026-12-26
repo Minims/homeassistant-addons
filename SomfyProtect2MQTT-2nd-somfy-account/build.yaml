@@ -8,5 +8,3 @@ labels:
   org.opencontainers.image.description: "Publish Somfy Home Alarm as MQTT messages."
   org.opencontainers.image.source: "https://github.com/Minims/homeassistant-addons"
   org.opencontainers.image.licenses: "Apache License 2.0"
-args:
-  VERSION: "2026.12.2"

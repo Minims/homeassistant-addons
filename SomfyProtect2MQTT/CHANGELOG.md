@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.7
+
+- Fix the stale build argument that installed SomfyProtect2MQTT 2026.12.2 instead of 2026.12.6 ([#329](https://github.com/Minims/SomfyProtect2MQTT/issues/329)).
+- Add-on packaging release: keep source tag 2026.12.6 and bump the add-on version to trigger a rebuild for existing installations.
+
 ## 2026.12.6
 
 - Preserve authenticated delayed ICE consent replies while retaining validation and the 30-second expiry (#297).

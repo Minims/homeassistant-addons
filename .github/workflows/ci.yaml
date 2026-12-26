@@ -55,6 +55,11 @@ jobs:
           else
             pipx install zizmor
           fi
+      - name: Check Somfy build and configuration
+        if: matrix.name == 'ShellCheck'
+        run: |
+          bash tests/test_somfyprotect_build.sh
+          bash tests/test_somfyprotect_config.sh
       - name: Run ${{ matrix.name }}
         run: ${{ matrix.run }}
 
