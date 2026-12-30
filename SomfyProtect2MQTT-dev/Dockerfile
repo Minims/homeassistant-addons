@@ -49,8 +49,10 @@ RUN mkdir -p /usr/bin/SomfyProtect2MQTT \
 
 # Install python3 requirements
 WORKDIR /usr/bin/SomfyProtect2MQTT/somfyProtect2Mqtt
+# The base image pins musl and musl-utils, but musl-dev requires the repository revision.
 # hadolint ignore=DL3018
-RUN apk add --no-cache --virtual .crc32c-build build-base crc32c-dev \
+RUN apk add --no-cache --upgrade musl musl-utils \
+    && apk add --no-cache --virtual .crc32c-build build-base crc32c-dev \
     && CRC32C_PURE_PYTHON=0 pip3 install --no-cache-dir --no-binary=google-crc32c \
         --retries 5 --resume-retries 5 --timeout 120 -r requirements/addon.txt \
     && pip3 check \
