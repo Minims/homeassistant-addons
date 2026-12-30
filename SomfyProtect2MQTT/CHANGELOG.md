@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.10
+
+- Fix installation and update failures on amd64 and aarch64 caused by incompatible Alpine musl packages ([#334](https://github.com/Minims/SomfyProtect2MQTT/issues/334), [#335](https://github.com/Minims/SomfyProtect2MQTT/issues/335)).
+- This add-on packaging update uses SomfyProtect2MQTT 2026.12.9.
+
 ## 2026.12.9
 
 - Send WebRTC keep-alives every 30 seconds during live video to address periodic interruptions ([#322](https://github.com/Minims/SomfyProtect2MQTT/issues/322)).
