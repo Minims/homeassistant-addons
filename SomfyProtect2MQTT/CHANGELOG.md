@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027.1.0a (dev)
+
+- Request a WebRTC keyframe before the first video packet when the camera advertises a single primary video source. This experimental change targets FHD startup stalls on Outdoor Cameras ([#302](https://github.com/Minims/SomfyProtect2MQTT/issues/302)).
+- Debug logs identify whether the request used the SDP offer or incoming RTP. If FHD still stalls, select HD in Somfy Protect.
+
 ## 2026.12.10
 
 - Fix installation and update failures on amd64 and aarch64 caused by incompatible Alpine musl packages ([#334](https://github.com/Minims/SomfyProtect2MQTT/issues/334), [#335](https://github.com/Minims/SomfyProtect2MQTT/issues/335)).
